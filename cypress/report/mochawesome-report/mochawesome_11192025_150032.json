@@ -1,0 +1,144 @@
+{
+  "stats": {
+    "suites": 1,
+    "tests": 3,
+    "passes": 3,
+    "pending": 0,
+    "failures": 0,
+    "start": "2025-11-19T18:00:11.580Z",
+    "end": "2025-11-19T18:00:32.194Z",
+    "duration": 20614,
+    "testsRegistered": 3,
+    "passPercent": 100,
+    "pendingPercent": 0,
+    "other": 0,
+    "hasOther": false,
+    "skipped": 0,
+    "hasSkipped": false
+  },
+  "results": [
+    {
+      "uuid": "aa93400a-fbc0-429a-8f35-cf31c71868a6",
+      "title": "",
+      "fullFile": "cypress\\e2e\\carrinho.cy.js",
+      "file": "cypress\\e2e\\carrinho.cy.js",
+      "beforeHooks": [],
+      "afterHooks": [],
+      "tests": [],
+      "suites": [
+        {
+          "uuid": "87114d5c-1823-484d-b6d1-c226e4c13da9",
+          "title": "Carrinho EBAC",
+          "fullFile": "",
+          "file": "",
+          "beforeHooks": [],
+          "afterHooks": [],
+          "tests": [
+            {
+              "title": "Validar produto no carrinho",
+              "fullTitle": "Carrinho EBAC Validar produto no carrinho",
+              "timedOut": null,
+              "duration": 8091,
+              "state": "passed",
+              "speed": "medium",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "cy.get('.woocommerce-message').should('be.visible');\ncy.get('.woocommerce-message > .button').click();\ncy.url().should('contain', '/carrinho'); // Valida se o produto chegou ao carrinho\ncy.get('.product-name').should('contain', 'Aero Daily Fitness Tee'); // Valida quantidade inicial\ncy.get('.input-text.qty').should('have.value', '1');",
+              "err": {},
+              "uuid": "af9bc522-23dc-4c2e-bd80-9a499cef0dde",
+              "parentUUID": "87114d5c-1823-484d-b6d1-c226e4c13da9",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "Aumentar quantidade no carrinho",
+              "fullTitle": "Carrinho EBAC Aumentar quantidade no carrinho",
+              "timedOut": null,
+              "duration": 5606,
+              "state": "passed",
+              "speed": "medium",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "cy.get('.woocommerce-message > .button').click(); // Aumenta quantidade\ncy.get('.plus').click(); // Valida aumento de itens no carrinho\ncy.get('.quantity > .input-text').should('have.value', '2');",
+              "err": {},
+              "uuid": "b8861679-8988-423c-a5df-8d643bf6f810",
+              "parentUUID": "87114d5c-1823-484d-b6d1-c226e4c13da9",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "Remover item do carrinho",
+              "fullTitle": "Carrinho EBAC Remover item do carrinho",
+              "timedOut": null,
+              "duration": 6781,
+              "state": "passed",
+              "speed": "medium",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "cy.get('.woocommerce-message > .button').click();\ncy.url().should('contain', '/carrinho');\ncy.get('.cart_item > .product-remove').click(); // Verifica carrinho vazio\ncy.contains('Seu carrinho está vazio').should('be.visible');",
+              "err": {},
+              "uuid": "25acf0eb-3e5d-41d4-9926-142742094d5a",
+              "parentUUID": "87114d5c-1823-484d-b6d1-c226e4c13da9",
+              "isHook": false,
+              "skipped": false
+            }
+          ],
+          "suites": [],
+          "passes": [
+            "af9bc522-23dc-4c2e-bd80-9a499cef0dde",
+            "b8861679-8988-423c-a5df-8d643bf6f810",
+            "25acf0eb-3e5d-41d4-9926-142742094d5a"
+          ],
+          "failures": [],
+          "pending": [],
+          "skipped": [],
+          "duration": 20478,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 2000
+        }
+      ],
+      "passes": [],
+      "failures": [],
+      "pending": [],
+      "skipped": [],
+      "duration": 0,
+      "root": true,
+      "rootEmpty": true,
+      "_timeout": 2000
+    }
+  ],
+  "meta": {
+    "mocha": {
+      "version": "7.0.1"
+    },
+    "mochawesome": {
+      "options": {
+        "quiet": false,
+        "reportFilename": "mochawesome",
+        "saveHtml": true,
+        "saveJson": true,
+        "consoleReporter": "spec",
+        "useInlineDiffs": false,
+        "code": true
+      },
+      "version": "7.1.4"
+    },
+    "marge": {
+      "options": {
+        "reportDir": "cypress/report/mochawesome-report",
+        "overwrite": true,
+        "html": true,
+        "json": true,
+        "timestamp": "mmddyyyy_HHMMss"
+      },
+      "version": "6.3.2"
+    }
+  }
+}

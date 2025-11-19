@@ -1,0 +1,125 @@
+{
+  "stats": {
+    "suites": 1,
+    "tests": 2,
+    "passes": 2,
+    "pending": 0,
+    "failures": 0,
+    "start": "2025-11-19T18:00:47.047Z",
+    "end": "2025-11-19T18:00:54.177Z",
+    "duration": 7130,
+    "testsRegistered": 2,
+    "passPercent": 100,
+    "pendingPercent": 0,
+    "other": 0,
+    "hasOther": false,
+    "skipped": 0,
+    "hasSkipped": false
+  },
+  "results": [
+    {
+      "uuid": "937321be-4e6b-452f-aa43-a67d5aad35a3",
+      "title": "",
+      "fullFile": "cypress\\e2e\\produto.cy.js",
+      "file": "cypress\\e2e\\produto.cy.js",
+      "beforeHooks": [],
+      "afterHooks": [],
+      "tests": [],
+      "suites": [
+        {
+          "uuid": "852b448d-c3f6-432f-9b57-a1ed7c4bce3c",
+          "title": "Produtos EBAC",
+          "fullFile": "",
+          "file": "",
+          "beforeHooks": [],
+          "afterHooks": [],
+          "tests": [
+            {
+              "title": "Pesquisar e abrir detalhe do produto",
+              "fullTitle": "Produtos EBAC Pesquisar e abrir detalhe do produto",
+              "timedOut": null,
+              "duration": 3244,
+              "state": "passed",
+              "speed": "fast",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "cy.visit('/produtos/');\ncy.get('.products .product').first().find('a').first().click();\ncy.get('.product_title').should('be.visible');",
+              "err": {},
+              "uuid": "3da21046-6cfe-45be-9d4f-8c5af706ac90",
+              "parentUUID": "852b448d-c3f6-432f-9b57-a1ed7c4bce3c",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "Adicionar produto ao carrinho",
+              "fullTitle": "Produtos EBAC Adicionar produto ao carrinho",
+              "timedOut": null,
+              "duration": 3525,
+              "state": "passed",
+              "speed": "fast",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "cy.escolherProduto();\ncy.validarProdutoNoCarrinhoComSucesso();",
+              "err": {},
+              "uuid": "7bd4012f-2969-4663-8f45-8ededff9b972",
+              "parentUUID": "852b448d-c3f6-432f-9b57-a1ed7c4bce3c",
+              "isHook": false,
+              "skipped": false
+            }
+          ],
+          "suites": [],
+          "passes": [
+            "3da21046-6cfe-45be-9d4f-8c5af706ac90",
+            "7bd4012f-2969-4663-8f45-8ededff9b972"
+          ],
+          "failures": [],
+          "pending": [],
+          "skipped": [],
+          "duration": 6769,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 2000
+        }
+      ],
+      "passes": [],
+      "failures": [],
+      "pending": [],
+      "skipped": [],
+      "duration": 0,
+      "root": true,
+      "rootEmpty": true,
+      "_timeout": 2000
+    }
+  ],
+  "meta": {
+    "mocha": {
+      "version": "7.0.1"
+    },
+    "mochawesome": {
+      "options": {
+        "quiet": false,
+        "reportFilename": "mochawesome",
+        "saveHtml": true,
+        "saveJson": true,
+        "consoleReporter": "spec",
+        "useInlineDiffs": false,
+        "code": true
+      },
+      "version": "7.1.4"
+    },
+    "marge": {
+      "options": {
+        "reportDir": "cypress/report/mochawesome-report",
+        "overwrite": true,
+        "html": true,
+        "json": true,
+        "timestamp": "mmddyyyy_HHMMss"
+      },
+      "version": "6.3.2"
+    }
+  }
+}
